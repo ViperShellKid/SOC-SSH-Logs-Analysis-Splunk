@@ -1,0 +1,19 @@
+investigation_queries.txt
+
+
+index=practice_index EventCode=4625
+| stats count by src_ip
+| sort - count
+
+index=practice_index EventCode=4624
+| table _time Account_Name src_ip Logon_Type
+
+index=practice_index EventCode=4720
+
+index=practice_index EventCode=4104
+| table _time User ScriptBlockText
+
+index=practice_index EventCode=4688
+| table User New_Process_Name Parent_Process_Name
+
+index=practice_index EventCode=1102
